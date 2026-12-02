@@ -13,7 +13,7 @@ El método de Simpson compuesto aproxima el área bajo la curva dividiendo el in
 
 ## Uso y validación
 
-Desde la carpeta raíz puedes ejecutar todas las pruebas con `mvn -B -ntp clean verify`, o cada una por separado con `mvn -B -ntp -Dtest=Prueba1TamanoTest test` (cambia la clase para las pruebas 2–4). El pipeline Jenkins tiene una etapa por prueba. Para ejecutar un archivo de cálculo, usa `mvn -B -ntp compile exec:java -Dexec.args="ruta/al/archivo.txt"`. `analyze` valida pares, longitudes, finitud y variación antes de calcular.
+Desde la carpeta raíz puedes ejecutar todas las pruebas con `mvn -B -ntp clean verify`, o cada una por separado con `mvn -B -ntp -Dtest=Prueba1TamanoTest test` (cambia la clase para las pruebas 2–4). Jenkins conserva las etapas Build/Test/Deliver y Maven lista las cuatro clases durante Test. Para ejecutar un archivo de cálculo, usa `mvn -B -ntp compile exec:java -Dexec.args="ruta/al/archivo.txt"`. `analyze` valida pares, longitudes, finitud y variación antes de calcular.
 
 ## Resultados verificados
 
