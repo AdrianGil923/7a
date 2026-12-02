@@ -25,7 +25,7 @@ public class Main {
         double[] x=xs.stream().mapToDouble(Double::doubleValue).toArray();
         double[] y=ys.stream().mapToDouble(Double::doubleValue).toArray();
         ProbeCalculator.Analysis a=new ProbeCalculator().analyze(x,y,estimate);
-        System.out.printf(Locale.ROOT,"Resultado PROBE: %s%n",Path.of(args[0]).getFileName());
+        System.out.println("Resultado PROBE");
         System.out.printf(Locale.ROOT,"r = %.9f, r² = %.9f, t = %.9f, área de cola = %.9g%n",a.correlation(),a.coefficientOfDetermination(),a.tStatistic(),a.significanceTailArea());
         System.out.printf(Locale.ROOT,"β0 = %.9f, β1 = %.9f, yk = %.9f%n",a.intercept(),a.slope(),a.prediction());
         System.out.printf(Locale.ROOT,"σ = %.9f, Range 70%% = %.9f, LPI = %.9f, UPI = %.9f%n",a.residualStandardDeviation(),a.predictionRange(),a.lowerPredictionInterval(),a.upperPredictionInterval());

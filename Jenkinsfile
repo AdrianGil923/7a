@@ -14,10 +14,7 @@ node('agent') {
         }
 
         stage('Deliver') {
-            sh 'mvn -B -ntp compile exec:java -Dexec.args="src/test/resources/com/psp/program7/prueba-1-tamano.txt"'
-            sh 'mvn -B -ntp compile exec:java -Dexec.args="src/test/resources/com/psp/program7/prueba-2-horas.txt"'
-            sh 'mvn -B -ntp compile exec:java -Dexec.args="src/test/resources/com/psp/program7/prueba-3-tamano-demo.txt"'
-            sh 'mvn -B -ntp compile exec:java -Dexec.args="src/test/resources/com/psp/program7/prueba-4-horas-demo.txt"'
+            sh './scripts/run-tests.sh'
         }
     } finally {
         archiveArtifacts artifacts: 'target/site/jacoco/**, target/*.jar', allowEmptyArchive: true, fingerprint: true
