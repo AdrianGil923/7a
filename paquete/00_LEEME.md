@@ -4,7 +4,7 @@
 
 Este paquete organiza los documentos en el orden que indica el Assignment Kit. Los cálculos y pruebas requeridos están completos. Los registros personales que no se pueden deducir del PDF están señalados como **PENDIENTE: dato real del estudiante**; no se deben entregar como si fueran mediciones reales.
 
-Para compilar y ejecutar las seis pruebas automatizadas desde la raíz: `mvn -B -ntp clean verify`. El pipeline Jenkins ejecuta además los cuatro escenarios demostrativos y publica JUnit, JaCoCo y el JAR.
+Para compilar y ejecutar los cuatro casos automatizados desde la raíz: `mvn -B -ntp clean verify`. El pipeline Jenkins ejecuta además los cuatro escenarios y publica JUnit, JaCoCo y el JAR.
 
 ## Datos que hacen falta para cerrar una entrega personal
 

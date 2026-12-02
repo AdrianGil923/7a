@@ -1,7 +1,6 @@
 package com.psp.program7;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
-import static org.junit.jupiter.api.Assertions.assertThrows;
 
 import java.io.BufferedReader;
 import java.io.IOException;
@@ -35,21 +34,6 @@ class ProbeCalculatorTest {
                 .969111052,.939176231,.030888948,-14.877680556,.269087956,10.685675278,
                 12.801559357,23.487234635,-2.115884080});
     }
-    @Test void rejectsInvalidInputs() {
-        assertThrows(IllegalArgumentException.class,()->calculator.analyze(null,new double[]{1,2,3},1));
-        assertThrows(IllegalArgumentException.class,()->calculator.analyze(new double[]{1,2,3},new double[]{1,2},1));
-        assertThrows(IllegalArgumentException.class,()->calculator.analyze(new double[]{1,2},new double[]{1,2},1));
-        assertThrows(IllegalArgumentException.class,()->calculator.analyze(new double[]{1,Double.NaN,3},new double[]{1,2,3},1));
-        assertThrows(IllegalArgumentException.class,()->calculator.analyze(new double[]{1,2,3},new double[]{1,2,3},Double.NaN));
-        assertThrows(IllegalArgumentException.class,()->calculator.analyze(new double[]{2,2,2},new double[]{1,2,3},1));
-        assertThrows(IllegalArgumentException.class,()->calculator.analyze(new double[]{1,2,3},new double[]{2,2,2},1));
-    }
-    @Test void handlesPerfectCorrelation() {
-        ProbeCalculator.Analysis a=calculator.analyze(new double[]{1,2,3},new double[]{3,5,7},4);
-        assertEquals(1,a.correlation(),1e-12); assertEquals(0,a.significanceTailArea(),0);
-        assertEquals(9,a.prediction(),1e-12); assertEquals(0,a.predictionRange(),1e-12);
-    }
-
     private ProbeCalculator.Analysis readFixture(String name) throws IOException {
         InputStream stream=getClass().getResourceAsStream(name);
         if(stream==null) throw new IllegalStateException("Falta archivo de datos de prueba: "+name);

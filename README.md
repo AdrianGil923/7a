@@ -9,7 +9,7 @@ mvn -B -ntp clean verify
 mvn -B -ntp compile exec:java -Dexec.args="src/test/resources/com/psp/program7/prueba-1-tamano.txt"
 ```
 
-La primera orden ejecuta seis pruebas JUnit y genera el reporte JaCoCo. Para correr cualquier entrada, el archivo lleva `xk` en la primera línea y después pares `x|y`. La distribución t se integra con Simpson compuesto. En VS Code, abre la carpeta raíz que contiene `pom.xml`.
+La primera orden ejecuta los cuatro casos JUnit y genera el reporte JaCoCo. Para correr cualquier entrada, el archivo lleva `xk` en la primera línea y después pares `x|y`. La distribución t se integra con Simpson compuesto. En VS Code, abre la carpeta raíz que contiene `pom.xml`.
 
 ## Jenkins
 
