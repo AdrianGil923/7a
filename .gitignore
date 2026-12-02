@@ -1,0 +1,9 @@
+# Maven build output
+/target/
+
+# Java artifacts
+*.class
+
+# IDE files
+.vscode/
+.idea/

@@ -1,0 +1,52 @@
+
+Prueba 1: tamaño estimado → tamaño real añadido/modificado (n=10)
+  r                           0.954496574
+  r²                          0.911063710
+  t                           9.052736157
+  área de cola                0.000017752
+  intercepto                  -22.552532752
+  pendiente                   1.727932426
+  predicción                  644.429383764
+  desv. estándar residual     197.895580131
+  rango 70%                   230.001719702
+  UPI 70%                     874.431103466
+  LPI 70%                     414.427664062
+
+Prueba 2: tamaño estimado → horas reales (n=10)
+  r                           0.933306898
+  r²                          0.871061766
+  t                           7.351544842
+  área de cola                0.000079820
+  intercepto                  -4.038881575
+  pendiente                   0.168126650
+  predicción                  60.858005280
+  desv. estándar residual     23.710851557
+  rango 70%                   27.557647473
+  UPI 70%                     88.415652752
+  LPI 70%                     33.300357807
+
+Prueba 3: programas 3–6; tamaño real; estimación para programa 7 (n=4)
+  r                           0.718836575
+  r²                          0.516726022
+  t                           1.462340333
+  área de cola                0.281163425
+  intercepto                  139.919321931
+  pendiente                   0.686778663
+  predicción                  205.163294930
+  desv. estándar residual     73.703739058
+  rango 70%                   124.162037710
+  UPI 70%                     329.325332639
+  LPI 70%                     81.001257220
+
+Prueba 4: programas 3–6; horas reales; estimación para programa 7 (n=4)
+  r                           0.969111052
+  r²                          0.939176231
+  t                           5.557146959
+  área de cola                0.030888948
+  intercepto                  -14.877680556
+  pendiente                   0.269087956
+  predicción                  10.685675278
+  desv. estándar residual     7.599124562
+  rango 70%                   12.801559357
+  UPI 70%                     23.487234635
+  LPI 70%                     -2.115884080
