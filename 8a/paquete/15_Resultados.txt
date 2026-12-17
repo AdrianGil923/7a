@@ -1,0 +1,16 @@
+
+===== Prueba 1: históricos Tabla 1 =====
+Resultado de regresión múltiple (horas)
+n = 6, grados de libertad = 2
+β0 = 0.566457470, β1 = 0.065329255, β2 = 0.008718736, β3 = 0.151048648
+Horas proyectadas = 20.757369160
+σ residual = 3.495935320, t(0.35,2) = 1.386206560, Range 70% = 6.131471718
+LPI 70% = 14.625897442, UPI 70% = 26.888840877
+
+===== Prueba 2: históricos Tabla 3 =====
+Resultado de regresión múltiple (horas)
+n = 6, grados de libertad = 2
+β0 = 6.701336536, β1 = 0.078366037, β2 = 0.015041331, β3 = 0.246056333
+Horas proyectadas = 140.901985561
+σ residual = 22.650775104, t(0.35,2) = 1.386206560, Range 70% = 38.849783932
+LPI 70% = 102.052201630, UPI 70% = 179.751769493

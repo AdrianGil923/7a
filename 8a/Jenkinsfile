@@ -1,0 +1,19 @@
+node('agent') {
+    try {
+        stage('Build') {
+            checkout scm
+            dir('8a') { sh 'mvn -B -ntp clean package' }
+        }
+
+        stage('Test') {
+            dir('8a') { sh 'mvn -B -ntp verify' }
+        }
+
+        stage('Deliver') {
+            dir('8a') { sh 'chmod +x scripts/run-tests.sh && ./scripts/run-tests.sh' }
+        }
+    } finally {
+        junit testResults: '8a/target/surefire-reports/TEST-*.xml', allowEmptyResults: true
+        archiveArtifacts artifacts: '8a/target/site/jacoco/**, 8a/target/*.jar, 8a/paquete/**', allowEmptyArchive: true, fingerprint: true
+    }
+}
